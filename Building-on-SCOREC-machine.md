@@ -1,0 +1,60 @@
+## Environment
+
+open a new file named "env-source.sh" and write the following into it:
+
+```
+module load \
+cmake \
+gcc/4.9.2 \
+mpich3/3.1.2-thread-multiple \
+parmetis/mpich3.1.2/4.0.3 \
+zoltan/mpich3.1.2/3.81 \
+simmetrix/simModSuite
+```
+
+Then source it:
+
+```
+source env-source.sh
+```
+
+## configure
+
+open a new file named "config.sh" and write the following into it:
+
+```
+opt="-Wextra -pedantic -g -O3 "
+
+cmake .. \
+-DCMAKE_C_COMPILER=mpicc \
+-DCMAKE_CXX_COMPILER=mpicxx \
+-DCMAKE_Fortran_COMPILER=gfortran \
+-DCMAKE_C_FLAGS="$opt" \
+-DCMAKE_CXX_FLAGS="$opt" \
+-DCMAKE_EXE_LINKER_FLAGS="-ldl $opt" \
+-DCMAKE_INSTALL_PREFIX=$PWD/install_nothread/ \
+-DSCOREC_PREFIX=**/path/to/core/build/install** \
+-DPHASTA_SRC_DIR=**/path/to/phasta** \
+-DPHASTA_INCOMPRESSIBLE=OFF \
+-DPHASTA_COMPRESSIBLE=ON \
+-DPHASTA_USE_SVLS=OFF \
+-DPHASTA_USE_PETSC=OFF \
+..
+```
+Notice:
+* set `-DSCOREC_PREFIX` to the path where the core code is installed
+* set `-DPHASTA_SRC_DIR` to the path to the PHASTA code
+
+Then source it under build directory:
+
+```
+mkdir build
+cd build
+source ../config.sh
+```
+
+## compile
+
+```
+make -j 8
+```
