@@ -3,7 +3,7 @@
 
 The usage of the transferAndAdapter is: 
 ```
-./transferAndAdapter case_id
+mpirun -np #N_procs ./transferAndAdapter case_id
 ```
 
 For the discrete geometry, just set `case_id` to be 0. 
