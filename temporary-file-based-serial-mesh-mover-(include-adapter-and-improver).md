@@ -23,3 +23,5 @@ mpirun -np 4 ./solutionProjection updated_model.smd outmesh_4_parts.sms
 ```
 
 As an output, one should get a folder named `N-procs_case`. This includes the new restart and geombc files for PHASTA. 
+
+Meanwhile, one should also get the new model `updated_model.smd` and the new partitioned mesh `dst_mesh.sms`
