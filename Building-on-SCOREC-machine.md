@@ -70,6 +70,7 @@ In the build directory, one should have an execution `loopChefPhasta`
 To run the phastaChef loop driver, one should prepare the following files in the same folder: `adapt.inp`, `input.config`, `solver.inp`. `adapt.inp` is the file used when running `chef`; `input.config` and `solver.inp` are the files used when running `phasta`.
 
 Command to run the execution:
-mpirun -np #processors ./loopChefPhasta [max number of time steps]
+
+`mpirun -np #processors ./loopChefPhasta [max number of time steps]`
 
 One may note that in `solver.inp`, we also have a number for the time steps. That one dictates how many time steps in one solver. After that, it will trigger the mesh adaptation. The max number of time steps dictates how many time steps in total. 
