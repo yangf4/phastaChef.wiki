@@ -62,7 +62,7 @@ make -j 8
 ```
 
 ## run
-In the build directory, one should have an execution "`loopChefPhasta`"
+In the build directory, one should have an execution `loopChefPhasta`
 
-To run the phastaChef loop driver, one should prepare the following files: adapt.inp
+To run the phastaChef loop driver, one should prepare the following files in the same folder: `adapt.inp`, `input.config`, `solver.inp`. `adapt.inp` is the file used when running `chef`; `input.config` and `solver.inp` are the files used when running `phasta`.
 
