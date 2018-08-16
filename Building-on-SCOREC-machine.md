@@ -60,3 +60,9 @@ source ../config.sh
 ```
 make -j 8
 ```
+
+## run
+In the build directory, one should have an execution "`loopChefPhasta`"
+
+To run the phastaChef loop driver, one should prepare the following files: adapt.inp
+
