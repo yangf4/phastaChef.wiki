@@ -26,6 +26,7 @@ open a new file named "config.sh" and write the following into it:
 opt="-Wextra -pedantic -g -O3 "
 
 cmake .. \
+-DCMAKE_BUILD_TYPE=Release \
 -DCMAKE_C_COMPILER=mpicc \
 -DCMAKE_CXX_COMPILER=mpicxx \
 -DCMAKE_Fortran_COMPILER=gfortran \
