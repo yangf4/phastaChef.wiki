@@ -1,3 +1,6 @@
+## Checkout codes
+To compile `phastaChef`, one needs to checkout [phasta](https://github.com/SCOREC/phasta) and install [core](https://github.com/SCOREC/core) first.
+
 ## Environment
 
 open a new file named "env-source.sh" and write the following into it:
@@ -19,7 +22,7 @@ Then source it:
 source env-source.sh
 ```
 
-## configure
+## Configure
 
 open a new file named "config.sh" and write the following into it:
 
@@ -55,13 +58,13 @@ cd build
 source ../config.sh
 ```
 
-## compile
+## Compile
 
 ```
 make -j 8
 ```
 
-## run
+## Run
 In the build directory, one should have an execution `loopChefPhasta`
 
 To run the phastaChef loop driver, one should prepare the following files in the same folder: `adapt.inp`, `input.config`, `solver.inp`. `adapt.inp` is the file used when running `chef`; `input.config` and `solver.inp` are the files used when running `phasta`.
