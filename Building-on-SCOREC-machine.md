@@ -6,6 +6,7 @@ open a new file named "env-source.sh" and write the following into it:
 module load \
 cmake \
 gcc/4.9.2 \
+libles/15 \
 mpich3/3.1.2-thread-multiple \
 parmetis/mpich3.1.2/4.0.3 \
 zoltan/mpich3.1.2/3.81 \
