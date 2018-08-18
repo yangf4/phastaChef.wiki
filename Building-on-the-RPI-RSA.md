@@ -1,5 +1,5 @@
 # Compile with mvapich2
-## Environment
+## environment
 
 open a new file named "env-rsa.sh" and write the following into it:
 
@@ -59,7 +59,7 @@ make -j 8
 ```
 
 # Compile with openmpi
-## Environment
+## environment
 
 open a new file named "env-rsa.sh" and write the following into it:
 
