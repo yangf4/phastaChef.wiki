@@ -69,7 +69,10 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME
 
 module load \
   gcc/6.3.0_1 \
-  openmpi/2.1.1_1 \ 
+  openmpi/2.1.1_1 \
+  parmetis \
+  zoltan \
+  pumi \
   simmetrix/simModSuite/12.0-180811 \
   cmake/3.9.1
 ```
