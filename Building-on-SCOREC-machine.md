@@ -1,7 +1,7 @@
 ## Checkout codes
 To compile `phastaChef`, one needs to checkout [phasta](https://github.com/SCOREC/phasta) and install [core](https://github.com/SCOREC/core) first.
 
-Notice that, we need to enable the FORTRAN interface for use with phastaChef. Please set:
+Notice that, when compiling core code, one needs to enable the FORTRAN interface for use with phastaChef. Please set:
 
 ``-DPUMI_FORTRAN_INTERFACE=ON`` 
 
